@@ -4,6 +4,6 @@
 2. Yingwei Pan, Tao Mei, Ting Yao, Houqiang Li, Yong Rui, **Jointly Modeling Embedding and Translation to Bridge Video and Language**, [PDF](http://arxiv.org/pdf/1505.01861v3.pdf).
 3. Huan Yang, Baoyuan Wang, Stephen Lin, David Wipf, Minyi Guo, Baining Guo, **Unsupervised Extraction of Video Highlights Via Robust Recurrent
 Auto-encoders**, [PDF](http://arxiv.org/pdf/1510.01442.pdf).
-4. Haonan Yu, Jiang Wang, Zhiheng Huang, Yi Yang, Wei Xu, ** Video Paragraph Captioning using Hierarchical Recurrent Neural Networks**, [PDF](http://arxiv.org/pdf/1510.07712.pdf).
+4. Haonan Yu, Jiang Wang, Zhiheng Huang, Yi Yang, Wei Xu, **Video Paragraph Captioning using Hierarchical Recurrent Neural Networks**, [PDF](http://arxiv.org/pdf/1510.07712.pdf).
 
 [add your publication below]
