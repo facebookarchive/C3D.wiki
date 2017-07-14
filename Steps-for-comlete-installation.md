@@ -40,10 +40,13 @@ export LD_LIBRARY_PATH="/usr/lib/cuda/lib64/:/home/vsharma/Codes/cuDNNv5/lib64/:
 **make all -j8** 
 
 make distribute 
+
 make pycaffe
+
 make matcaffe
 
 I've it is helpful :)
 
 best, Vivek
+
 [Makefile.config.txt](https://github.com/facebook/C3D/files/1144742/Makefile.config.txt)
