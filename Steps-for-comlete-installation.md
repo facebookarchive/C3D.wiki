@@ -37,15 +37,9 @@ export LD_LIBRARY_PATH="/usr/lib/cuda/lib64/:/home/vsharma/Codes/cuDNNv5/lib64/:
 
 **3.7)** Finally make, attached is my makefile.config (renamed to makefile.config.txt) for more details 
 
-**make all -j8** 
+**make all -j8**,  **make distribute**, **make pycaffe**, **make matcaffe**
 
-make distribute 
-
-make pycaffe
-
-make matcaffe
-
-I've it is helpful :)
+**I hope you find it helpful. Please contact me if you need any help.**
 
 best, Vivek
 
