@@ -5,6 +5,6 @@
 3. Huan Yang, Baoyuan Wang, Stephen Lin, David Wipf, Minyi Guo, Baining Guo, **Unsupervised Extraction of Video Highlights Via Robust Recurrent
 Auto-encoders**, [PDF](http://arxiv.org/pdf/1510.01442.pdf).
 4. Haonan Yu, Jiang Wang, Zhiheng Huang, Yi Yang, Wei Xu, **Video Paragraph Captioning using Hierarchical Recurrent Neural Networks**, [PDF](http://arxiv.org/pdf/1510.07712.pdf).
-5. Diba, Ali, Vivek Sharma, and Luc Van Gool. **Deep temporal linear encoding networks.** In CVPR 2017. [PDF](https://arxiv.org/pdf/1611.06678v1.pdf)
+5. Diba, Ali, Vivek Sharma, and Luc Van Gool. **Deep temporal linear encoding networks.** In CVPR, 2017. [PDF](https://arxiv.org/pdf/1611.06678v1.pdf)
 
 [add your publication below]
