@@ -32,7 +32,7 @@ NVCCFLAGS += **-D_FORCE_INLINES** -ccbin=$(CXX) -Xcompiler -fPIC $(COMMON_FLAGS)
 
 **3.6)** Export Cuda and CuDNN 
 export PATH=/usr/local/cuda-7.5/bin:$PATH
-export LD_LIBRARY_PATH="/usr/lib/cuda/lib64/:/home/vsharma/Codes/cuDNNv5/lib64/:/usr/local/cuda/lib64/:/home/vsharma/intel/mkl/lib/intel64:$LD_LIBRARY_PATH"
+export LD_LIBRARY_PATH="/usr/lib/cuda/lib64/:/home/vsharma/Codes/cuDNNv5/lib64/:/usr/local/cuda/lib64/:/home/vsharma/intel/mkl/lib/intel64:/home/vsharma/temp/opencv_c3d/install/lib:$LD_LIBRARY_PATH"
 
 
 **3.7)** Finally make, attached is my makefile.config (renamed to makefile.config.txt) for more details 
